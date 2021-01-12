@@ -37,8 +37,13 @@ Casos de Uso - Cenário Principal:
 ## # WIREFRAME (esboço de UI/UX)
 
 > Mobile
+![Mobile - Home](https://www.figma.com/file/kOauCHW1LzkNH6hQK5tavy/versao-DSDeliver?node-id=1%3A414)
+![Mobile - Orders](https://www.figma.com/file/kOauCHW1LzkNH6hQK5tavy/versao-DSDeliver?node-id=1%3A700)
+![Mobile - Navigate](https://www.figma.com/file/kOauCHW1LzkNH6hQK5tavy/versao-DSDeliver?node-id=1%3A668)
 
-> Desktop 
+> Desktop
+![Desktop - Home](https://www.figma.com/file/kOauCHW1LzkNH6hQK5tavy/versao-DSDeliver?node-id=1%3A2)
+![Desktop - Orders](https://www.figma.com/file/kOauCHW1LzkNH6hQK5tavy/versao-DSDeliver?node-id=1%3A280)
 
 ## # Requisitos Não Funcionais 
 
