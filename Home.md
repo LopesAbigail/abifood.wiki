@@ -15,21 +15,21 @@ Casos de Uso - Cenário Principal:
 
 * Registrar pedido:
 
-* * [OUT] O sistema deve apresentar listagem de todos os produtos, com nome, preço, descrição e foto, ordenados por nome. (TODO: fazer paginação) 
+ * [OUT] O sistema deve apresentar listagem de todos os produtos, com nome, preço, descrição e foto, ordenados por nome. (TODO: fazer paginação) 
 
-* * [IN] O cliente deve selecionar produtos desejados e informa localização de entrega 
+ * [IN] O cliente deve selecionar produtos desejados e informa localização de entrega 
 
-* * [OUT] O sistema deve informar o código do pedido 
+ * [OUT] O sistema deve informar o código do pedido 
 
-* Entregar pedido:
+ Entregar pedido:
 
 **  [OUT] O sistema deve informar uma listagem contendo código, valor total, tempo (período entre o momento atual e o horário em que o pedido foi realizado) e os itens solicitados dos pedidos pendentes, ordenados do mais antigo para o mais recente 
 
-* * [IN] O entregador deve selecionar um pedido 
+ * [IN] O entregador deve selecionar um pedido 
 
-* * [OUT] O sistema deve informar um mapa com a rota até a localização da entrega 
+ * [OUT] O sistema deve informar um mapa com a rota até a localização da entrega 
 
-* * [IN] O entregador deve informar que o produto foi entregue 
+ * [IN] O entregador deve informar que o produto foi entregue 
 
 ## # Modelagem Conceitual – Modelo de Domínio em nível de análise 
 
