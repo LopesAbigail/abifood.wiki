@@ -45,21 +45,21 @@ Casos de Uso - Cenário Principal:
 > Aqueles que se referem a características do produto (ISO/IEC 9126) - funcionalidade, segurança, acurácia, etc.
 
 * Back end: 
-> STS 
-> Spring Boot 
-> Spring Initializr 
-> Maven 
-> Java
-> Spring Data JPA – ferramenta ORM 
-> Heroku 
-> Heroku CLI 
+* > STS 
+* > Spring Boot 
+* > Spring Initializr 
+* > Maven 
+* > Java
+* > Spring Data JPA – ferramenta ORM 
+* > Heroku 
+* > Heroku CLI 
 
 * Front end Web: 
-> React JS: bblioteca JavaScript para desenvolvimento de app com SPA 
-> Leaflet 
-> SPA: carrega, de modo assíncrono, apenas o conteúdo principal da página 
-> Axios Library
+* > React JS: bblioteca JavaScript para desenvolvimento de app com SPA 
+* > Leaflet 
+* > SPA: carrega, de modo assíncrono, apenas o conteúdo principal da página 
+* > Axios Library
  
 * Front end Mobile 
-> React Native 
-> Expo Client 
+* > React Native 
+* > Expo Client 
