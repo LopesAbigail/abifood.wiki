@@ -14,12 +14,11 @@ Projeto comercial que consiste em um sistema básico de entrega de alimentos. Re
 Casos de Uso - Cenário Principal: 
 
 * Registrar pedido:
+ > * [OUT] O sistema deve apresentar listagem de todos os produtos, com nome, preço, descrição e foto, ordenados por nome. (TODO: fazer paginação) 
 
- * [OUT] O sistema deve apresentar listagem de todos os produtos, com nome, preço, descrição e foto, ordenados por nome. (TODO: fazer paginação) 
+>  * [IN] O cliente deve selecionar produtos desejados e informa localização de entrega 
 
- * [IN] O cliente deve selecionar produtos desejados e informa localização de entrega 
-
- * [OUT] O sistema deve informar o código do pedido 
+>  * [OUT] O sistema deve informar o código do pedido 
 
 * Entregar pedido:
 
@@ -27,21 +26,17 @@ Casos de Uso - Cenário Principal:
 
 > * [IN] O entregador deve selecionar um pedido 
 
- * [OUT] O sistema deve informar um mapa com a rota até a localização da entrega 
+>  * [OUT] O sistema deve informar um mapa com a rota até a localização da entrega 
 
- * [IN] O entregador deve informar que o produto foi entregue 
+>  * [IN] O entregador deve informar que o produto foi entregue 
 
 ## # Modelagem Conceitual – Modelo de Domínio em nível de análise 
 
 > Entidades, atributos e associações
 
-
-
 ## # WIREFRAME (esboço de UI/UX)
 
-> Mobile 
-
- 
+> Mobile
 
 > Desktop 
 
@@ -50,20 +45,21 @@ Casos de Uso - Cenário Principal:
 > Aqueles que se referem a características do produto (ISO/IEC 9126) - funcionalidade, segurança, acurácia, etc.
 
 * Back end: 
-* * STS 
-* * Spring Boot 
-* * Spring Initializr 
-* * Maven 
-* * Java 
-* * Spring Data JPA – ferramenta ORM 
-* * Heroku 
-* * Heroku CLI 
+> STS 
+> Spring Boot 
+> Spring Initializr 
+> Maven 
+> Java
+> Spring Data JPA – ferramenta ORM 
+> Heroku 
+> Heroku CLI 
 
 * Front end Web: 
-* * React JS: bblioteca JavaScript para desenvolvimento de app com SPA 
-* * Leaflet 
-* * SPA: carrega, de modo assíncrono, apenas o conteúdo principal da página 
-* * Axios Library 
-* * Front end Mobile 
-* * React Native 
-* * Expo Client
+> React JS: bblioteca JavaScript para desenvolvimento de app com SPA 
+> Leaflet 
+> SPA: carrega, de modo assíncrono, apenas o conteúdo principal da página 
+> Axios Library
+ 
+* Front end Mobile 
+> React Native 
+> Expo Client 
