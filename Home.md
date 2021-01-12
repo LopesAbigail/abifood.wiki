@@ -21,11 +21,11 @@ Casos de Uso - Cenário Principal:
 
  * [OUT] O sistema deve informar o código do pedido 
 
- Entregar pedido:
+* Entregar pedido:
 
-**  [OUT] O sistema deve informar uma listagem contendo código, valor total, tempo (período entre o momento atual e o horário em que o pedido foi realizado) e os itens solicitados dos pedidos pendentes, ordenados do mais antigo para o mais recente 
+> * [OUT] O sistema deve informar uma listagem contendo código, valor total, tempo (período entre o momento atual e o horário em que o pedido foi realizado) e os itens solicitados dos pedidos pendentes, ordenados do mais antigo para o mais recente 
 
- * [IN] O entregador deve selecionar um pedido 
+> * [IN] O entregador deve selecionar um pedido 
 
  * [OUT] O sistema deve informar um mapa com a rota até a localização da entrega 
 
